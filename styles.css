@@ -139,3 +139,23 @@ body{background:#08090d;color:#f4eee6}
  .cinema-copy h1{font-size:55px}
  .cinema-author small{font-size:7px}
 }
+
+
+/* CALM MOTION PASS — remove decorative movement; keep the composition still */
+.embers,.stage-orbit,.samurai-aura,.moon-halo,.ground-mist,.chapter-light,.letterbox,
+.film-grain,.film-vignette{animation:none!important}
+.embers{display:none!important}
+.stage-orbit{display:none!important}
+.samurai-aura,.moon-halo,.blood-moon,.ground-mist,.mist-one,.mist-two,
+.torii,.distant-mountains{animation:none!important;transition:none!important}
+.blood-moon{transform:none!important;opacity:.68}
+.samurai-aura{transform:translate(-50%,-50%) scale(1)!important;opacity:.72}
+.ground-mist,.mist-one,.mist-two{transform:none!important;translate:none!important;opacity:.42}
+.film-grain{animation:none!important;opacity:.045}
+.letterbox{display:none!important;height:0!important;animation:none!important}
+.chapter-light{animation:none!important;transform:none!important;opacity:.45}
+[data-reveal]{opacity:1!important;transform:none!important;filter:none!important;transition:opacity .22s ease!important}
+[data-reveal].revealed{opacity:1!important;transform:none!important}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
